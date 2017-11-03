@@ -1,7 +1,5 @@
 ![desktopJS](https://raw.githubusercontent.com/wiki/morgan-stanley/desktopJS/images/logo.png)
 
-Welcome to the desktopJS wiki.
-
 ## Advanced guides and docs
 
 For advanced guides and an extensive API documentation:
